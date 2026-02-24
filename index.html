@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeWithAman</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div class="scanlines"></div>
+
+  <!-- ── TOP BAR ──────────────────────────────── -->
+  <nav class="topbar">
+    <div class="topbar-left">
+      <div class="dot dot-r"></div>
+      <div class="dot dot-y"></div>
+      <div class="dot dot-g"></div>
+      <span class="topbar-title">aman@portfolio:~$</span>
+    </div>
+    <div class="topbar-right">
+      <a href="#about">./about</a>
+      <a href="#skills">./skills</a>
+      <a href="#projects">./projects</a>
+      <a href="#experience">./exp</a>
+      <a href="#contact">./contact</a>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+
+    <!-- ── HERO ─────────────────────────────────── -->
+    <section class="hero" id="about">
+
+      <div class="hero-terminal fade-up">
+        <div class="terminal-window">
+          <div class="term-bar">
+            <div class="dot dot-r"></div>
+            <div class="dot dot-y"></div>
+            <div class="dot dot-g"></div>
+            <span class="title">~/portfolio/README.md</span>
+          </div>
+          <div class="term-body">
+
+            <div class="term-line">
+              <div class="prompt">root@server:~$ <span>my profile.json</span></div>
+              <div class="output">
+                <span class="name-big">Aman Pandey</span>
+                <span class="role">// Full-Stack Developer &amp; Systems Architect</span>
+                <span class="desc">
+                  Crafting high-performance systems &amp; beautiful interfaces<br>
+                  from kernel-space to the cloud. Passionate about open-source,<br>
+                  distributed systems, and pixel-perfect UI.
+                </span>
+              </div>
+            </div>
+
+            <div class="term-line">
+              <div class="prompt">root@server:~$ <span>echo $LOCATION</span></div>
+              <div class="output">Bhopal, Madhya Pradesh — Remote-first</div>
+            </div>
+
+            <div class="term-line">
+              <div class="prompt">root@server:~$ <span class="blink">▌</span></div>
+            </div>
+
+          </div>
+        </div>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">./view_projects</a>
+          <a href="#contact"  class="btn btn-outline">./hire_me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-up delay-2">
+        <div class="avatar-frame">
+          <img src="WhatsApp Image 2026-02-23 at 12.03.43 AM.jpeg" alt="Aman Pandey" />
+          <div class="avatar-overlay"></div>
+          <div class="scan-bar"></div>
+          <div class="avatar-corner tl"></div>
+          <div class="avatar-corner tr"></div>
+          <div class="avatar-corner bl"></div>
+          <div class="avatar-corner br"></div>
+          <div class="avatar-tag"><span class="status-dot"></span>Open to Work</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── SKILLS ────────────────────────────────── -->
+    <section id="skills">
+      <div class="section-header">
+        <div class="section-label">// my skills.sh</div>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" style="animation-delay:.1s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#x1F980</div>
+            <div class="skill-name">Rust</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:90%;animation-delay:.3s"></div></div>
+          <div class="bar-label"><span>cargo build --release</span><span>90%</span></div>
+        </div>
+
+        <div class="skill-card" style="animation-delay:.2s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#128013</div>
+            <div class="skill-name">Python</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%;animation-delay:.4s"></div></div>
+          <div class="bar-label"><span>import expertise</span><span>85%</span></div>
+        </div>
+
+        <div class="skill-card" style="animation-delay:.3s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#x26A1</div>
+            <div class="skill-name">TypeScript</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:92%;animation-delay:.5s"></div></div>
+          <div class="bar-label"><span>tsx --watch</span><span>92%</span></div>
+        </div>
+
+        <div class="skill-card" style="animation-delay:.4s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#128051</div>
+            <div class="skill-name">Docker</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:88%;animation-delay:.6s"></div></div>
+          <div class="bar-label"><span>kubectl get pods</span><span>88%</span></div>
+        </div>
+
+        <div class="skill-card" style="animation-delay:.5s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#x2601</div>
+            <div class="skill-name">AWS</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:80%;animation-delay:.7s"></div></div>
+          <div class="bar-label"><span>terraform apply</span><span>80%</span></div>
+        </div>
+
+        <div class="skill-card" style="animation-delay:.6s">
+          <div class="skill-card-header">
+            <div class="skill-icon">&#x1F427</div>
+            <div class="skill-name">Linux</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:95%;animation-delay:.8s"></div></div>
+          <div class="bar-label"><span>chmod +x life.sh</span><span>95%</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ───────────────────────────────── -->
+    <section id="projects">
+      <div class="section-header">
+        <div class="section-label">// ls -la ./projects/</div>
+        <h2 class="section-title">Real World <span>Projects</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card fade-up delay-1">
+          <div class="project-img">
+            <img src="E-commerce Inage.webp" alt="ecommerce app" />
+            <div class="project-img-overlay"></div>
+            <div class="project-badge">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">E-Commerce Application</div>
+            <div class="project-desc">A full-stack e-commerce application built with MongoDB, Express, React and Node.js featuring product listings, cart management, user authentication and payment integration.</div>
+            <div class="project-tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">React</span>
+              <span class="tag">Express</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AmanPandey-akp/E-CommerceApplication" class="proj-link">&#8594 GitHub</a>
+              <a href="https://www.youtube.com/@codewavesolution" class="proj-link">&#8594 Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up delay-2">
+          <div class="project-img">
+            <img src="PowerBi Project.jpeg" alt="PowerBI" />
+            <div class="project-img-overlay"></div>
+            <div class="project-badge">Data Analytics</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">PowerBI — Analytics Dashboard</div>
+            <div class="project-desc">A powerful business intelligence dashboard built with Power BI featuring real-time data visualisation, interactive reports, KPI tracking and automated insights for data-driven decision making.</div>
+            <div class="project-tags">
+              <span class="tag">PowerBI</span>
+              <span class="tag">DAX</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Azure</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AmanPandey-akp" class="proj-link">&#8594 GitHub</a>
+              <a href="https://www.youtube.com/@codewavesolution" class="proj-link">&#8594 Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-up delay-3">
+          <div class="project-img">
+            <img src="n8n Project.webp" alt="AI Automation" />
+            <div class="project-img-overlay"></div>
+            <div class="project-badge">AI Automation Tool</div>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Lead Generating — AI Agent</div>
+            <div class="project-desc">An AI powered lead generation automation tool built with n8n that automatically captures, qualifies and nurtures leads through intelligent workflows, CRM integration and multi-channel outreach.</div>
+            <div class="project-tags">
+              <span class="tag">n8n</span>
+              <span class="tag">OpenAI</span>
+              <span class="tag">Webhooks</span>
+              <span class="tag">CRM</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/AmanPandey-akp" class="proj-link">&#8594 GitHub</a>
+              <a href="https://www.youtube.com/@codewavesolution" class="proj-link">&#8594 Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── EXPERIENCE ─────────────────────────────── -->
+    <section id="experience">
+      <div class="section-header">
+        <div class="section-label">// git log --oneline career</div>
+        <h2 class="section-title">Work <span>Experience</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item fade-up">
+          <div class="tl-date">2023 — Present</div>
+          <div class="tl-role">Senior Systems Engineer</div>
+          <div class="tl-company">▸ Cloudflare, Inc.</div>
+          <div class="tl-desc">Architected core routing infrastructure serving 3 trillion DNS requests/day. Led migration of legacy C++ services to Rust, reducing memory footprint by 60% while improving throughput 4×.</div>
+        </div>
+
+        <div class="timeline-item fade-up delay-1">
+          <div class="tl-date">2021 — 2023</div>
+          <div class="tl-role">Full-Stack Engineer</div>
+          <div class="tl-company">▸ Vercel</div>
+          <div class="tl-desc">Built the edge runtime environment powering Next.js serverless deployments. Contributed to open-source tooling used by over 500,000 developers globally.</div>
+        </div>
+
+        <div class="timeline-item fade-up delay-2">
+          <div class="tl-date">2019 — 2021</div>
+          <div class="tl-role">Backend Engineer</div>
+          <div class="tl-company">▸ Stripe</div>
+          <div class="tl-desc">Developed payment processing APIs handling $600B in annual transaction volume. Implemented fraud detection algorithms that reduced chargebacks by 34%.</div>
+        </div>
+
+        <div class="timeline-item fade-up delay-3">
+          <div class="tl-date">2017 — 2019</div>
+          <div class="tl-role">Software Engineer</div>
+          <div class="tl-company">▸ GitHub</div>
+          <div class="tl-desc">Maintained core git hosting infrastructure and contributed to the Actions CI/CD platform from early beta through GA launch.</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── CONTACT ────────────────────────────────── -->
+    <section id="contact">
+      <div class="section-header">
+        <div class="section-label">// ssh pandey07aman@gmail.com</div>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p>Open to full-time roles, contract work, and open-source collaboration.<br>Let's build something incredible together.</p>
+          <div class="contact-links">
+            <a href="mailto:pandey07aman@gmail.com" class="contact-link">
+              <span class="cl-icon"></span> pandey07aman@gmail.com
+            </a>
+            <a href="https://github.com/AmanPandey-akp" class="contact-link">
+              <span class="cl-icon"></span> github.com/amanpandey-akp
+            </a>
+            <a href="https://www.linkedin.com/in/aman-pandey-developer/" class="contact-link">
+              <span class="cl-icon"></span> linkedin.com/in/aman-pandey-developer
+            </a>
+            <a href="https://www.instagram.com/amanpandey_akp/" class="contact-link">
+              <span class="cl-icon"></span> @amanpandey_akp
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <div class="form-group">
+            <label>// Your Name</label>
+            <input type="text" placeholder="Name" />
+          </div>
+          <div class="form-group">
+            <label>// Email Address</label>
+            <input type="email" placeholder="Gmail" />
+          </div>
+          <div class="form-group">
+            <label>// Message</label>
+            <textarea placeholder="Tell me about your project..."></textarea>
+          </div>
+          <a href="#" class="btn btn-primary" style="text-align:center;">./send_message</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────────── -->
+    <footer>
+      <span>&copy 2025 <span class="f-green">Aman Pandey</span> — Built with <span class="f-green">&#x2665</span> &amp; Expertise</span>
+      <span>root@portfolio:~$ <span class="f-green">uptime 24/7</span></span>
+    </footer>
+
+  </div><!-- /wrapper -->
+
+  <script>
+    // Custom cursor
+    const cursor = document.getElementById('cursor');
+    document.addEventListener('mousemove', e => {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.querySelectorAll('a, button, .skill-card, .project-card').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.style.transform  = 'translate(-50%,-50%) scale(2)';
+        cursor.style.borderColor = '#ffb300';
+      });
+      el.addEventListener('mouseleave', () => {
+        cursor.style.transform  = 'translate(-50%,-50%) scale(1)';
+        cursor.style.borderColor = 'var(--green)';
+      });
+    });
+
+    // Scroll-triggered fade-up animations
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.animationPlayState = 'running';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up, .skill-card').forEach(el => {
+      el.style.animationPlayState = 'paused';
+      obs.observe(el);
+    });
+
+    // Active nav link highlight on scroll
+    const sections = document.querySelectorAll('section');
+    const navLinks  = document.querySelectorAll('.topbar-right a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 80) current = s.id;
+      });
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === '#' + current ? 'var(--green)' : '';
+      });
+    });
+  </script>
+
+</body>
+</html>
